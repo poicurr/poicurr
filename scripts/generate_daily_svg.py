@@ -6,22 +6,21 @@ import random, pathlib
 W, H = 800, 200
 JST = timezone(timedelta(hours=9))
 GAGS = [
-  "Today's Reflection: Don't stake your life on the README",
+  "I wanted to make a game. Anyway, my text editor supports Arabic ligatures now.",
+  "Lost 50% of our user base today. Dad bought a Mac.",
   "Abandon previous projects when new ideas pop up",
   "Get bored halfway through",
   "Revolutionary ideas strike late at night.",
-  "Development fueled by sheer willpower",
   "Tip: Read the README before running ‘npm start’",
   "Bugs are features. Features are gods. Gods rush deployment",
-  "CI isn't just red-glowing decor",
   "Zero issues. Not peace, but indifference",
   "TODOs written in the README mostly stay TODOs",
-  "Optimize after it works. Decorate the README first",
-  "Screenshots over comments",
   "LGTMeow 🐱: Appearance is justice",
-  "Documentation is an asset. Maintenance is an obligation",
   "The space between README lines matters more than code",
-  "Don't put off tests or README until tomorrow. Do them today",
+  "My code is open source. So far, nobody has threatened to use it.",
+  "The physics simulation is now deterministic. The robot falls over identically every time.",
+  "We support Windows, Linux, and theoretically macOS.",
+  "I finally achieved work-life balance. Both are falling apart equally.",
   "404 is a performance",
 ]
 
